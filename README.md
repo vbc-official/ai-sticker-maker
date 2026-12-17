@@ -1,6 +1,6 @@
-# AI Sticker Maker (`AI-45`)
+# AI Sticker Maker
 
-> **Tạo bộ nhãn dán cá nhân từ ảnh.** — Dành cho **Người dùng ứng dụng chat** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
+> **Tạo bộ nhãn dán cá nhân từ ảnh.** - Dành cho **Người dùng ứng dụng chat** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
 
 Tạo bộ nhãn dán cá nhân từ ảnh.
 
@@ -15,15 +15,12 @@ Tạo bộ nhãn dán cá nhân từ ảnh.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Khóa Đặc Điểm Nhân Vật (Character Consistency Sheet):**
-2. **Thiết kế Ma trận 8–16 Biểu cảm Tiếng Việt:**
-3. **Chuẩn hóa Prompt Tạo Lưới Sticker (Sticker Sheet / Single Pose):**
-4. **Quy chuẩn Tách nền & Xuất File Theo Nền Tảng:**
+1. Lỗi thường gặp & Cách khắc phục
 
 ## Tài liệu bên trong
 
-- [skills/ai-sticker-maker/SKILL.md](./skills/ai-sticker-maker/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-sticker-maker/references/templates.md](./skills/ai-sticker-maker/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-sticker-maker/SKILL.md](./skills/ai-sticker-maker/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-sticker-maker/references/templates.md](./skills/ai-sticker-maker/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -45,5 +42,5 @@ Chép thư mục `skills/ai-sticker-maker/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

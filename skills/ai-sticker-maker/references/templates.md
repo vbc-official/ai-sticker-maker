@@ -1,4 +1,4 @@
-# Mẫu Bộ Nhãn Dán & Ví Dụ Thực Tế — AI Sticker Maker
+# Mẫu Bộ Nhãn Dán & Ví Dụ Thực Tế - AI Sticker Maker
 
 Tài liệu gồm 2 blueprint (bộ cá nhân 12 biểu cảm & bộ bán hàng 8 biểu cảm) cùng 1 ví dụ hoàn chỉnh bằng tiếng Việt.
 
@@ -7,7 +7,7 @@ Tài liệu gồm 2 blueprint (bộ cá nhân 12 biểu cảm & bộ bán hàng 
 ## Mẫu 1: Blueprint Bộ Sticker Cá Nhân 12 Biểu Cảm (Chibi 2D)
 
 ```markdown
-### [CHARACTER ANCHOR — KHÓA NHÂN VẬT]
+### [CHARACTER ANCHOR - KHÓA NHÂN VẬT]
 - Giới tính / Độ tuổi / Chủ thể: [Nam/Nữ/Bé/Mèo/Chó]
 - Tóc & Khuôn mặt: [Màu tóc, kiểu tóc, mắt to/kính tròn...]
 - Trang phục cố định: [Áo hoodie vàng / Áo thun trắng...]
@@ -30,17 +30,17 @@ Tài liệu gồm 2 blueprint (bộ cá nhân 12 biểu cảm & bộ bán hàng 
 
 ---
 
-## Mẫu 2: Blueprint Bộ Sticker Bán Hàng Online (8 Biểu Cảm — Zalo OA / Messenger)
+## Mẫu 2: Blueprint Bộ Sticker Bán Hàng Online (8 Biểu Cảm - Zalo OA / Messenger)
 
 ```markdown
-1. Chốt đơn: Cầm búa gõ bảng / giơ ngón cái — "CHỐT ĐƠN!"
-2. Tư vấn: Đeo tai nghe, mỉm cười thân thiện — "DẠ CÓ Ạ"
-3. Đang ship: Đội mũ bảo hiểm chạy xe giao hàng — "ĐANG GIAO"
-4. Freeship: Cầm hộp quà có cánh bay — "FREESHIP"
-5. Cảm ơn khách: Cúi chào 90 độ kèm tim — "CẢM ƠN"
-6. Kiểm tra tin: Cầm kính lúp soi màn hình — "ĐỢI SHOP XÍU"
-7. Hết hàng: Gãi đầu bối rối, bảng Sold Out — "HẾT MẤT RỒI"
-8. Giảm giá: Mắt sáng rực, cầm biển % — "GIẢM SỐC"
+1. Chốt đơn: Cầm búa gõ bảng / giơ ngón cái - "CHỐT ĐƠN!"
+2. Tư vấn: Đeo tai nghe, mỉm cười thân thiện - "DẠ CÓ Ạ"
+3. Đang ship: Đội mũ bảo hiểm chạy xe giao hàng - "ĐANG GIAO"
+4. Freeship: Cầm hộp quà có cánh bay - "FREESHIP"
+5. Cảm ơn khách: Cúi chào 90 độ kèm tim - "CẢM ƠN"
+6. Kiểm tra tin: Cầm kính lúp soi màn hình - "ĐỢI SHOP XÍU"
+7. Hết hàng: Gãi đầu bối rối, bảng Sold Out - "HẾT MẤT RỒI"
+8. Giảm giá: Mắt sáng rực, cầm biển % - "GIẢM SỐC"
 ```
 
 ---
@@ -54,7 +54,7 @@ Tài liệu gồm 2 blueprint (bộ cá nhân 12 biểu cảm & bộ bán hàng 
 > `A 4x3 grid sticker sheet of 12 cute 2D chibi vector stickers featuring the exact same chubby orange tabby cat wearing a mint green apron and round black glasses. Expressions: 1) waving hello cheerfully, 2) thumbs up OK wink, 3) bowing gratefully with hearts, 4) laughing hysterically with tears, 5) crying sadly under a rain cloud, 6) heart eyes in love, 7) shocked surprised face, 8) slamming a gavel happily, 9) riding a scooter delivering a box, 10) sleeping with Zzz, 11) cheering with fist up, 12) waving goodbye. Each sticker has a thick white die-cut border, bold clean outlines, flat bright colors, isolated on a solid uniform light gray background, no text --ar 4:3`
 
 **Quy trình hoàn thiện & Xuất file:**
-1. Tách nền từng ô bằng công cụ tách nền (giữ nguyên phần viền trắng die-cut dày ~8–12px).
+1. Tách nền từng ô bằng công cụ tách nền (giữ nguyên phần viền trắng die-cut dày ~8-12px).
 2. Thêm chữ tiếng Việt bằng font **Baloo 2 ExtraBold** (màu chữ nổi bật, thêm viền trắng `stroke 4px` + bóng nhẹ).
 3. Xuất file đúng chuẩn nền tảng:
    - **Zalo:** `320 × 320 px`, PNG trong suốt, nén dưới `100 KB`/file.
