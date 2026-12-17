@@ -13,6 +13,8 @@ metadata:
 
 # AI Sticker Maker - Tạo Bộ Nhãn Dán Cá Nhân Từ Ảnh
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này giúp chuyển ảnh chân dung thật, thú cưng hoặc linh vật (mascot) thành một bộ nhãn dán (sticker pack) đồng nhất về nét vẽ, trang phục và biểu cảm tiếng Việt tự nhiên, sẵn sàng tách nền và tải lên Zalo, Telegram hoặc Messenger.
 
 ## Khi nào kích hoạt (When to Use)

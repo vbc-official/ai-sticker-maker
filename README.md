@@ -1,46 +1,47 @@
 # AI Sticker Maker
 
-> **Tạo bộ nhãn dán cá nhân từ ảnh.** - Dành cho **Người dùng ứng dụng chat** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Lifestyle`
+> **EN:** Create personal sticker packs from photos | **VI:** Tạo bộ nhãn dán cá nhân từ ảnh
+> **Target Users / Đối tượng:** Chat App Users / Người dùng ứng dụng chat | **Group:** Dễ lan truyền | **Categories:** `Design, Lifestyle`
 
-Tạo bộ nhãn dán cá nhân từ ảnh.
+Create personal sticker packs from photos. Tạo bộ nhãn dán cá nhân từ ảnh.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Người dùng muốn biến ảnh selfie, ảnh bé, ảnh thú cưng hoặc linh vật shop thành bộ sticker chat hằng ngày.
 - Người dùng cần bộ sticker bán hàng / chăm sóc khách hàng trên Zalo OA, Messenger (ví dụ: *Chốt đơn*, *Đang ship*, *Cảm ơn*, *Hết hàng*).
 - Người dùng gặp tình trạng nhân vật bị biến dạng mặt giữa các sticker, nền không trong suốt hoặc sai kích thước khi tải lên Zalo/Telegram.
 - Người dùng muốn chuẩn bị prompt tạo ảnh lưới sticker (sticker sheet) để cắt nhanh thành từng file riêng lẻ.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Lỗi thường gặp & Cách khắc phục
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-sticker-maker/SKILL.md](./skills/ai-sticker-maker/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-sticker-maker/references/templates.md](./skills/ai-sticker-maker/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-sticker-maker/SKILL.md](./skills/ai-sticker-maker/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-sticker-maker/references/templates.md](./skills/ai-sticker-maker/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-sticker-maker.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-sticker-maker/` vào:
+### Antigravity (Plugin)
+Copy `ai-sticker-maker/` into your plugins directory / Chép thư mục `ai-sticker-maker/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-sticker-maker\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-sticker-maker/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-sticker-maker/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-sticker-maker/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
