@@ -1,0 +1,18 @@
+{
+  "name": "ai-sticker-maker",
+  "displayName": "AI Sticker Maker (AI-45) — Tạo bộ nhãn dán cá nhân từ ảnh",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-sticker-maker",
+  "homepage": "https://github.com/vbc-official/ai-sticker-maker",
+  "description": "Tạo bộ nhãn dán cá nhân từ ảnh. Dành cho Người dùng ứng dụng chat.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Người dùng muốn biến ảnh selfie, ảnh bé, ảnh thú cưng hoặc linh vật shop thành bộ sticker chat hằng ngày",
+    "Người dùng cần bộ sticker bán hàng / chăm sóc khách hàng trên Zalo OA, Messenger (ví dụ: *Chốt đơn*, *Đang ship*, *Cảm ơn*, *Hết hàng*)",
+    "Người dùng gặp tình trạng nhân vật bị biến dạng mặt giữa các sticker, nền không trong suốt hoặc sai kích thước khi tải lên Zalo/Telegram"
+  ]
+}
