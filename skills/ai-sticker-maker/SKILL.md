@@ -1,14 +1,7 @@
 ---
 name: ai-sticker-maker
-description: Tạo bộ nhãn dán (sticker) cá nhân hoặc linh vật thương hiệu từ ảnh chân dung/mô tả, đồng nhất nhân vật qua 8-16 biểu cảm tiếng Việt, viền trắng die-cut sắc nét và chuẩn thông số xuất file Zalo, Telegram, Messenger.
-metadata:
-  code: "AI-45"
-  title: "AI Sticker Maker"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Người dùng ứng dụng chat"
-  menu_categories: ["Design", "Lifestyle"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Sticker Maker: Tạo bộ nhãn dán (sticker) cá nhân hoặc linh vật thương hiệu từ ảnh chân dung/mô tả, đồng nhất nhân vật qua 8-16 biểu cảm tiếng Việt, viền trắng die-cut sắc nét và chuẩn thông số xuất file Zalo, Telegram, Messenger.
 ---
 
 # AI Sticker Maker - Tạo Bộ Nhãn Dán Cá Nhân Từ Ảnh
