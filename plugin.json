@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-sticker-maker",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create personal sticker packs from photos. Tạo bộ nhãn dán cá nhân từ ảnh. Target: Chat App Users / Người dùng ứng dụng chat.",
+  "description": "Create personal sticker packs from photos | Tạo bộ nhãn dán cá nhân từ ảnh",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng muốn biến ảnh selfie, ảnh bé, ảnh thú cưng hoặc linh vật shop thành bộ sticker chat hằng ngày",

@@ -51,6 +51,14 @@ Copy `skills/ai-sticker-maker/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Người dùng cần bộ sticker bán hàng / chăm sóc khách hàng trên Zalo OA, Messenger (ví dụ: *Chốt đơn*, *Đang ship*, *Cảm ơn*, *Hết hàng*)"*
 - *"Người dùng gặp tình trạng nhân vật bị biến dạng mặt giữa các sticker, nền không trong suốt hoặc sai kích thước khi tải lên Zalo/Telegram"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create personal sticker packs from photos
+- **Target Audience:** Chat App Users
+- **Operating Manual:** See [skills/ai-sticker-maker/SKILL.md](./skills/ai-sticker-maker/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-sticker-maker to create personal sticker packs from photos."*
+
 ---
 
 ## License / Giấy phép
